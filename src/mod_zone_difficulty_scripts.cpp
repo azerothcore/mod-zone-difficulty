@@ -7,6 +7,7 @@
 #include "GameTime.h"
 #include "ItemTemplate.h"
 #include "MapMgr.h"
+#include "ObjectMgr.h"
 #include "Pet.h"
 #include "Player.h"
 #include "PoolMgr.h"
