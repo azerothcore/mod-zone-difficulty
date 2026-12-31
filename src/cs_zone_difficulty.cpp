@@ -3,6 +3,7 @@
  */
 
 #include "Chat.h"
+#include "Language.h"
 #include "ZoneDifficulty.h"
 
 using namespace Acore::ChatCommands;
