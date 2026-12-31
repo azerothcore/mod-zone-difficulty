@@ -4,7 +4,9 @@
 
 #include "Config.h"
 #include "Chat.h"
+#include "DatabaseEnv.h"
 #include "GameTime.h"
+#include "Group.h"
 #include "ItemTemplate.h"
 #include "MapMgr.h"
 #include "ObjectMgr.h"
